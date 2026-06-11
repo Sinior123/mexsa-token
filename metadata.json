@@ -1,5 +1,6 @@
 {
   "name": "MEXSA Token",
   "symbol": "MEXSA",
-  "description": "Community token inspired by football rivalry."
+  "description": "Community token inspired by football rivalry.",
+  "image": "https://raw.githubusercontent.com/Sinior123/mexsa-token/main/logo.png"
 }
